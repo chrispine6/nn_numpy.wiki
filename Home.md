@@ -1,8 +1,13 @@
-Welcome to the nn_numpy wiki!
+# Welcome to the nn_numpy Wiki!
 
-## the neural network
-the idea of a artificial neural network was first proposed by an american scientists Warren McCulloch and Walter Pitts, in 1943. their model was based on the structure and function of the brain, and it was designed to simulate the way neurons process information.
-later, american psychologist Frank Rosenblatt, developed the perceptron, one of the first implementations of an artificial neural networks.
-while looking for efficient computational methods, early researchers were inspired by the human brain's structure and function, and tried to replicate its ability to learn, recognize patters, and process information in parallel.
-they were primarily developed to be able to recognize complex patterns in data, like images, speech or text. artificial neural networks excelled at tasks where traditional algorithms struggled, due to their ability to learn from examples without needing to be explicitly programmed for each scenario.
-ann's can model non-linear relationships between inputs and outputs, which is crucial in many real-world scenarios where relationships between variables are not straight forward or linear.
+## The Neural Network
+
+The idea of an artificial neural network was first proposed by American scientists Warren McCulloch and Walter Pitts in 1943. Their model was based on the structure and function of the brain, designed to simulate how neurons process information.
+
+Later, American psychologist Frank Rosenblatt developed the perceptron, one of the first implementations of an artificial neural network.
+
+While looking for efficient computational methods, early researchers were inspired by the human brain's structure and function, attempting to replicate its ability to learn, recognize patterns, and process information in parallel. 
+
+Artificial neural networks (ANNs) were primarily developed to recognize complex patterns in data, such as images, speech, or text. ANNs excelled at tasks where traditional algorithms struggled, due to their ability to learn from examples without needing to be explicitly programmed for each scenario.
+
+ANNs can model non-linear relationships between inputs and outputs, which is crucial in many real-world scenarios where relationships between variables are not straightforward or linear.
