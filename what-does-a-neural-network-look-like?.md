@@ -1,0 +1,7 @@
+A neural network is made of layers of interconnected neurons (some kind of nodes). Each neuron receives an input from the layer before it and performs some computation on it. 
+
+Every connection between neurons of different layers has a weight associated with it; it determines the importance of a neuron's output to another neuron. During the learning process, weights are adjusted to minimize the error of the network's predictions (done through backpropagation, which we'll look at soon). A higher weight means the input is more significant, while a lower or negative weight can mean the influence is diminished or even oppositional. By changing the weights, the ANN can adapt to different patterns in data, essentially learning which features are more predictive of the desired application.
+
+Each neuron also has a bias associated with it. It is essentially an adjustment added to the weighted sum of the inputs before passing it through the activation function. Biases help in tuning the network so that it doesn't just rely on input values. Without bias, a neuron would only activate if the weighted sum of its inputs is positive. But in reality, some neurons might need to activate even when the sum is zero or slightly negative, due to the context or inherent characteristics of the problem being solved.
+
+After the neuron calculates the weighted sum of its inputs plus the bias, the activation function determines whether the neuron should fire or not. It introduces non-linearity, which is crucial because real-world problems aren't always linear.
