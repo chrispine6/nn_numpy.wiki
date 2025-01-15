@@ -1,1 +1,0 @@
-Next, [what does a neural network look like?](https://github.com/chrispine6/nn_numpy/wiki/what-does-a-neural-network-look-like%3F)
