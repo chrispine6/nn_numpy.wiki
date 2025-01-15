@@ -1,5 +1,3 @@
-# Welcome to the nn_numpy Wiki!
-
 ## The Neural Network
 
 The idea of an artificial neural network was first proposed by American scientists Warren McCulloch and Walter Pitts in 1943. Their model was based on the structure and function of the brain, designed to simulate how neurons process information.
